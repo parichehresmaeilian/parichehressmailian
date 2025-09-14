@@ -1,10 +1,18 @@
-- 👋 Hi, I’m @parichehressmailian
-- 👀 I’m interested in studying artificial intelligence..
-- 🌱 I’m currently learning python..
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Optimizing Patient Triage, Flow, and Resource Allocation in Hospital Emergency Departments Using Machine Learning
 
-<!---
-parichehressmailian/parichehressmailian is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+This project aims to develop a machine learning-based system to optimize patient triage, flow, and resource allocation in hospital emergency departments.
+
+## Project Structure
+
+- `data/`: Contains the datasets used in the project.
+- `notebooks/`: Jupyter notebooks for exploratory data analysis and model prototyping.
+- `src/`: Source code for data processing, feature engineering, model training, and evaluation.
+- `requirements.txt`: A list of the Python packages required to run this project.
+
+## TODO
+
+- [ ] Add a more detailed description of the project.
+- [ ] Add instructions on how to set up the environment and run the code.
+- [ ] Add a description of the data used in the project.
+- [ ] Add a description of the models used in the project.
+- [ ] Add a description of the results.
